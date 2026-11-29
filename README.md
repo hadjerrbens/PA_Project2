@@ -2,7 +2,7 @@
 
 Advanced Programming, 3rd Year Engineering (Data Science), Abdelhamid Ibn Badis University, Mostaganem
 
-**Team:** Member A: `____` | Member B: `____` | Member C: `____`
+**Team:** Member A: `Bensaid Hadjer` | Member B: `Saffih Bouchra` | Member C: `Dellali Fatima`
 
 Part A: JSON analysis and visualization. Part B: video metadata extraction.
 **This repo starts from zero:** every `TODO` function is yours to write.
