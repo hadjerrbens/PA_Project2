@@ -1,10 +1,7 @@
 """
-flatten.py - MEMBER A owns this file.
+flatten.py : flatten the nested JSON and export output.csv
+Description: Flattens nested employee data into a tabular format for CSV export.
 
-Student(s): <names>
-Project: Project 2, Part A steps 3 and 6: flatten the nested JSON and export output.csv
-Description: <write 1-2 lines about what this module does>
-AI-generated code: <X>%. We confirm that we understand all the code.
 """
 import pandas as pd
 
@@ -12,16 +9,18 @@ from config import COLUMNS, LIST_SEP, OUTPUT_CSV
 
 
 def _join(values):
-    """
-    TODO: turn a list into ONE string joined with LIST_SEP, e.g. ["a","b"] -> "a;b".
+    """ tun a list into 1 string joined with LIST_SEP, e.g. ["a","b"] -> "a;b".
     Return "" if values is None or empty.
     """
-    raise NotImplementedError("TODO (Member A): implement _join")
+    if not values:
+        return ""
+    return LIST_SEP.join(str(v) for v in values)
+    
 
 
 def flatten_employee(emp):
     """
-    TODO: flatten ONE employee dict into a LIST of flat dicts (one dict per project/task).
+    flatten 1 employee dict into a list of flat dicts (one dict per project/task).
     Each dict must have exactly the keys in config.COLUMNS.
 
     Where the data lives (see the structure in README.md):
@@ -36,33 +35,70 @@ def flatten_employee(emp):
             ["experience"]["years" / "domains"]
               ["certifications"]["current" / "expired"]
               ["certifications"]["meta"]["verified" / "lastUpdated"]
-
-    Rules:
-      - use .get(key, default) at EVERY level so missing data never crashes
-      - loop over projects, and inside it over tasks
-      - lists (secondary, domains, current, expired) go through _join()
     """
-    raise NotImplementedError("TODO (Member A): implement flatten_employee")
+    
+    contact = emp.get("profile", {}).get("contact", {})
+    address = contact.get("address", {})
+    location = address.get("location", {})
+    timezone = location.get("geo", {}).get("timezone", {})
+
+    rows = []
+    for project in emp.get("profile", {}).get("projects", []) or []:
+        for task in project.get("tasks", []) or []:
+            #skills/certifications are stored under the task's assignedto
+            person = task.get("assignedTo", {}) or {}
+            skills = person.get("skills", {}) or {}
+            exp = skills.get("experience", {}) or {}
+            certs = exp.get("certifications", {}) or {}
+            meta = certs.get("meta", {}) or {}
+
+            rows.append({
+                "employee_id": emp.get("id", person.get("id", "")),
+                "employee_name": emp.get("name", person.get("name", "")),
+                "email": contact.get("email", ""),
+                "city": address.get("city", ""),
+                "state": location.get("state", ""),
+                "country": location.get("country", ""),
+                "timezone": timezone.get("name", ""),
+                "project_id": project.get("projectId", ""),
+                "project_name": project.get("name", ""),
+                "task_id": task.get("taskId", ""),
+                "task_description": task.get("description", ""),
+                "primary_skill": skills.get("primary", ""),
+                "secondary_skills": _join(skills.get("secondary")),
+                "years_experience": exp.get("years", None),
+                "domains": _join(exp.get("domains")),
+                "current_certs": _join(certs.get("current")),
+                "expired_certs": _join(certs.get("expired")),
+                "certs_verified": meta.get("verified", None),
+                "certs_last_updated": meta.get("lastUpdated", ""),
+            })
+    return rows
+
+    
 
 
 def build_dataframe(employees):
-    """
-    TODO: call flatten_employee() on every employee, collect all rows,
-    and return pd.DataFrame(rows, columns=COLUMNS).
-    Bonus: wrap each call in try/except and count the records you had to skip.
-    """
-    raise NotImplementedError("TODO (Member A): implement build_dataframe")
+    """Flatten all employees into one pandas DataFrame with the agreed columns."""
+    all_rows = []
+    skipped = 0
+    for emp in employees:
+        try:
+            all_rows.extend(flatten_employee(emp))
+        except (AttributeError, TypeError) as e:  # malformed record: skip but count
+            skipped += 1
+            print(f"[flatten] skipped a bad record ({e})")
+    if skipped:
+        print(f"[flatten] {skipped} record(s) skipped")
+    return pd.DataFrame(all_rows, columns=COLUMNS)
 
 
 def export_csv(df, path=OUTPUT_CSV):
-    """
-    TODO: save the DataFrame to `path` as CSV (index=False, encoding="utf-8")
-    and print how many rows and columns were saved.
-    """
-    raise NotImplementedError("TODO (Member A): implement export_csv")
+    """save the flat table to CSV with clean headers"""
+    df.to_csv(path, index=False, encoding="utf-8")
+    print(f"[flatten] Saved {len(df)} rows x {len(df.columns)} columns -> {path}")
 
 
 if __name__ == "__main__":
-    # Quick self-test: python flatten.py
     from loader import load_json
     export_csv(build_dataframe(load_json()))
