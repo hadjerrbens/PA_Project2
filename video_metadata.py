@@ -1,48 +1,82 @@
-"""
-video_metadata.py - MEMBER C owns this file.
-
-Student(s): <names>
-Project: Project 2, Part B: video metadata extraction
-Description: <write 1-2 lines about what this module does>
-AI-generated code: <X>%. We confirm that we understand all the code.
-Usage: python video_metadata.py [path_to_video]
+"""MEMBER C owns this file.
+ Part B: video metadata extraction
+Description: Reads a video with OpenCV and saves its metadata (name, format,
+             size, fps, number of frames, duration) in video_metadata.json.
+Usage: path_to_video
 """
 import json
 import os
 import sys
-
 import cv2
+ #cv2 is the OpenCV library, used for video processing
 
-from config import VIDEO_FILE, VIDEO_JSON
-
+from config import VIDEO_FILE, VIDEO_JSON #this is the default video file and the output JSON file
 
 def extract_metadata(video_path):
-    """
-    TODO: open the video with cv2.VideoCapture and return a dict with:
-      file_name, file_format (extension without the dot), frame_width, frame_height,
-      fps, total_frames, duration_seconds
+    # Check that the file exists
+    if not os.path.isfile(video_path):
+        raise ValueError(f"File not found: {video_path}")
 
-    Hints:
-      - cap.get(cv2.CAP_PROP_FRAME_WIDTH / FRAME_HEIGHT / FPS / FRAME_COUNT)
-      - duration = total_frames / fps   (careful: fps can be 0)
-      - os.path.splitext(path)[1] gives the extension
-      - raise ValueError if the file doesn't exist or cap.isOpened() is False
-      - ALWAYS cap.release() (use try/finally)
-    """
-    raise NotImplementedError("TODO (Member C): implement extract_metadata")
+    # Load in a video capture object
+    cap = cv2.VideoCapture(video_path)
 
+    try:
+        # Check that OpenCV can open it as a video
+        if not cap.isOpened():
+            raise ValueError(f"This is not a video file: {video_path}")
 
+        # Read the properties of the video
+        width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
+        height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+        fps = cap.get(cv2.CAP_PROP_FPS)
+        total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+
+        # duration = number of frames / frames per second
+        # If fps is 0 we cannot divide, so duration is 0
+        if fps > 0:
+            duration = total_frames / fps
+        else:
+            duration = 0
+
+        # os.path.splitext gives the extension (like ".mp4"), [1:] removes the dot
+        metadata = {
+            "file_name": os.path.basename(video_path),
+            "file_format": os.path.splitext(video_path)[1][1:],
+            "frame_width": width,
+            "frame_height": height,
+            "fps": round(fps, 2),
+            "total_frames": total_frames,
+            "duration_seconds": round(duration, 2),
+        }
+        return metadata
+    finally:
+        # Once we are done with the video, we have to release it
+        # (finally = it runs even if there was an error)
+        cap.release()
+
+#save the metadata dictionary in a JSON file 
 def save_metadata(metadata, path=VIDEO_JSON):
-    """TODO: write the dict to `path` as structured JSON (json.dump with indent=4)."""
-    raise NotImplementedError("TODO (Member C): implement save_metadata")
-
+    # Write the dictionary in a JSON file
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(metadata, f, indent=4)
 
 def main():
-    """
-    TODO: take the video path from sys.argv[1] (default VIDEO_FILE), call
-    extract_metadata, print it, save it. On error print a clean message (no crash).
-    """
-    raise NotImplementedError("TODO (Member C): implement main")
+    # Video path from the command line, or the default video from config.py
+    if len(sys.argv) > 1:
+        video_path = sys.argv[1]
+    else:
+        video_path = VIDEO_FILE
+
+    try:
+        metadata = extract_metadata(video_path)
+    except ValueError as e:
+        # Clean message, the program does not crash
+        print(f"Error: {e}")
+        return
+
+    print(json.dumps(metadata, indent=4))
+    save_metadata(metadata)
+    print(f"Saved to {VIDEO_JSON}")
 
 
 if __name__ == "__main__":
