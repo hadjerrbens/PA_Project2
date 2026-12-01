@@ -1,5 +1,5 @@
 """
-MEMBER C owns this file.
+Member C 
 Part A steps 1-2: read the JSON and explore its structure
 Description: Loads the employees JSON file and explores its structure
              (top-level keys, one full record, every key path with its type).
@@ -17,7 +17,7 @@ def load_json(path=DATA_FILE):
         print(f"Error: file not found -> {path}")
         raise SystemExit
     except json.JSONDecodeError:
-        print(f"Error: {path} is not a valid JSON file")
+        print(f"Error: {path} is not a valid JSON file!!")
         raise SystemExit
 
     # The file looks like {"employees": [ {...}, {...} ]}
@@ -75,7 +75,7 @@ def print_structure(employees):
 
 
 if __name__ == "__main__":
-    # Quick test: python loader.py
+    # Quick test: 
     emps = load_json()
     print(f"Loaded {len(emps)} employees\n")
     print_top_level()
