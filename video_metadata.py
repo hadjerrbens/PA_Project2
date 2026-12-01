@@ -1,4 +1,4 @@
-"""MEMBER C owns this file.
+"""MEMBER C
  Part B: video metadata extraction
 Description: Reads a video with OpenCV and saves its metadata (name, format,
              size, fps, number of frames, duration) in video_metadata.json.
