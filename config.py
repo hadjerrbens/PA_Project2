@@ -1,12 +1,4 @@
-"""
-config.py - SHARED SETTINGS. NOBODY EDITS THIS FILE ALONE.
-If you need a change, tell the team first (it affects everyone).
 
-Student(s): <names>
-Project: Project 2 - Data Types Manipulation
-Description: Paths and the agreed column names used by all modules.
-AI-generated code: <X>%. We confirm that we understand all the code.
-"""
 import os
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))

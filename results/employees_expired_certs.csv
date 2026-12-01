@@ -1,0 +1,1002 @@
+employee_id,employee_name,primary_skill,years_experience,expired_certs
+E00001,Tyler Jones,Java,10,CompTIA Security+
+E00004,Jeffrey Phillips,JavaScript,3,CompTIA Security+
+E00005,Sandra Harris,Java,8,CompTIA Security+
+E00006,Steven Moore,Go,9,CompTIA Security+
+E00007,Heather Jackson,Java,5,CompTIA Security+
+E00009,Brian Chen,Java,5,Oracle Java SE 8
+E00013,Zachary Palmer,C++,8,CompTIA Security+
+E00014,Russell Walker,C++,6,CompTIA Security+
+E00016,Jose Carrillo,JavaScript,8,CompTIA Security+
+E00017,Patricia Jordan,Go,4,Oracle Java SE 8
+E00018,Daniel Moran,Java,5,Oracle Java SE 8
+E00019,Dustin Webb,Java,5,CompTIA Security+
+E00020,James Huff,C++,10,CompTIA Security+
+E00021,Theodore Rodriguez,JavaScript,4,CompTIA Security+
+E00022,Daniel Johnson,Go,8,CompTIA Security+
+E00024,Gary Torres,C++,9,Oracle Java SE 8
+E00025,Chase Barrett,Go,4,CompTIA Security+
+E00026,Joseph Garcia,JavaScript,3,Oracle Java SE 8
+E00028,Monica Green,JavaScript,6,CompTIA Security+
+E00029,Shari Gutierrez,C++,8,Oracle Java SE 8
+E00034,Peter Davis,Python,4,CompTIA Security+
+E00036,Michael Gomez,Python,8,CompTIA Security+
+E00037,Courtney Mccarthy,Go,5,CompTIA Security+
+E00038,Angela Klein,C++,9,Oracle Java SE 8
+E00039,Jennifer Williams,JavaScript,7,CompTIA Security+
+E00041,Dennis Roman,Python,10,CompTIA Security+
+E00044,Christine Murray,C++,7,Oracle Java SE 8
+E00048,Andres Brooks,Go,9,Oracle Java SE 8
+E00049,Vanessa Brown,Java,4,CompTIA Security+
+E00050,Carlos Owens,C++,10,CompTIA Security+
+E00053,Adam Johnson,Java,8,Oracle Java SE 8
+E00054,Bridget Kennedy,Python,2,Oracle Java SE 8
+E00056,Jennifer Vasquez,Python,7,Oracle Java SE 8
+E00059,Scott Hardin,C++,5,Oracle Java SE 8
+E00063,John Nguyen,JavaScript,5,CompTIA Security+
+E00064,Jade Richards,C++,8,Oracle Java SE 8
+E00065,Gabriel Bates,Go,3,Oracle Java SE 8
+E00068,Jeremy Jones,C++,10,CompTIA Security+
+E00070,Laura Lin,Java,4,Oracle Java SE 8
+E00071,Virginia Robinson,Python,5,Oracle Java SE 8
+E00073,Greg Diaz,Java,6,CompTIA Security+
+E00076,James Graham,JavaScript,3,Oracle Java SE 8
+E00078,Ebony Taylor,C++,9,CompTIA Security+
+E00079,Shawn Hill,JavaScript,10,CompTIA Security+
+E00082,Rebecca Norris,C++,3,Oracle Java SE 8
+E00083,Linda Reyes,Go,6,Oracle Java SE 8
+E00086,William Miller,Go,8,CompTIA Security+
+E00089,Ronnie Wade,Go,9,CompTIA Security+
+E00091,Jeffrey Lewis,Go,7,Oracle Java SE 8
+E00092,Jay Wagner,Python,3,CompTIA Security+
+E00093,Danielle West,JavaScript,3,Oracle Java SE 8
+E00097,Ann Taylor,Python,8,Oracle Java SE 8
+E00099,Jenna Chang,JavaScript,6,Oracle Java SE 8
+E00101,Jason Jones,Go,4,Oracle Java SE 8
+E00106,Lindsey Washington,Go,4,Oracle Java SE 8
+E00107,Courtney Galvan,JavaScript,8,Oracle Java SE 8
+E00109,Jennifer Lynch,Java,9,CompTIA Security+
+E00113,Gabrielle Wilson,C++,4,CompTIA Security+
+E00114,Vanessa Hughes,Python,6,Oracle Java SE 8
+E00115,James Marquez,C++,3,CompTIA Security+
+E00116,Christine Smith,Go,7,CompTIA Security+
+E00118,Jamie Jackson,Python,5,CompTIA Security+
+E00119,Derek Gilbert,Go,5,CompTIA Security+
+E00121,Clarence Fuller,C++,4,Oracle Java SE 8
+E00122,Michelle Hernandez,JavaScript,2,CompTIA Security+
+E00125,Brittany Jones,JavaScript,3,Oracle Java SE 8
+E00128,Adrian Kirk MD,JavaScript,3,Oracle Java SE 8
+E00129,Eric Hoffman,C++,7,CompTIA Security+
+E00130,Nancy Brock,Python,3,CompTIA Security+
+E00131,Brittany Bell,Java,5,Oracle Java SE 8
+E00132,Nicholas Norris,C++,2,Oracle Java SE 8
+E00133,Kristina Hudson,Python,9,Oracle Java SE 8
+E00134,Stephanie Dunn,Java,5,CompTIA Security+
+E00135,Bradley Richards,C++,7,CompTIA Security+
+E00137,Robert Ross,C++,4,CompTIA Security+
+E00140,Daniel Smith,JavaScript,9,CompTIA Security+
+E00143,Thomas Crawford,Java,4,CompTIA Security+
+E00146,Rebecca Mann,Python,4,CompTIA Security+
+E00147,James Wilcox,Java,7,Oracle Java SE 8
+E00148,Roy Green,Python,4,CompTIA Security+
+E00149,Jason Olson,JavaScript,7,Oracle Java SE 8
+E00156,Taylor Henderson,Python,4,Oracle Java SE 8
+E00157,Jeremy White,JavaScript,2,Oracle Java SE 8
+E00158,Rhonda Moore,JavaScript,7,CompTIA Security+
+E00159,Grace Barrett,C++,10,CompTIA Security+
+E00160,Matthew Evans,Go,2,Oracle Java SE 8
+E00161,Jonathon Mora,Go,8,Oracle Java SE 8
+E00164,Tiffany Jensen,JavaScript,4,Oracle Java SE 8
+E00166,Dwayne Johnson,JavaScript,3,CompTIA Security+
+E00167,Randy Murphy,Python,6,CompTIA Security+
+E00168,Carly Reyes,JavaScript,4,Oracle Java SE 8
+E00169,Daniel Russell,C++,6,CompTIA Security+
+E00174,Thomas Sharp,Go,8,Oracle Java SE 8
+E00175,Megan Branch,Go,6,CompTIA Security+
+E00176,Mrs. Sarah Ballard,C++,2,CompTIA Security+
+E00178,Gregory Smith,Python,10,CompTIA Security+
+E00179,Gary Wiggins,Java,8,Oracle Java SE 8
+E00180,Cole Wilcox,JavaScript,3,CompTIA Security+
+E00181,Travis Moon,Java,7,CompTIA Security+
+E00182,John Jackson,JavaScript,4,Oracle Java SE 8
+E00183,Elizabeth Freeman,Python,5,Oracle Java SE 8
+E00185,Jordan Hughes,C++,10,Oracle Java SE 8
+E00187,Johnny Mckenzie,Java,8,Oracle Java SE 8
+E00188,Ronald Blair,Go,6,CompTIA Security+
+E00189,Jacqueline Lewis,Python,10,Oracle Java SE 8
+E00190,Anthony West,JavaScript,5,Oracle Java SE 8
+E00192,John Hutchinson,Go,10,CompTIA Security+
+E00195,Dakota Williams,C++,6,CompTIA Security+
+E00196,Michael Warren,Python,3,Oracle Java SE 8
+E00198,Alan Oneal,JavaScript,5,CompTIA Security+
+E00199,Rachel Carrillo,JavaScript,6,CompTIA Security+
+E00201,Brian Hernandez,Go,5,Oracle Java SE 8
+E00204,Melissa Taylor,Python,6,Oracle Java SE 8
+E00207,Stephanie Raymond,Java,10,CompTIA Security+
+E00210,Donna Pearson,Go,6,Oracle Java SE 8
+E00212,Connie Martinez,Python,6,Oracle Java SE 8
+E00213,Willie Norris,Python,9,CompTIA Security+
+E00214,Casey Ellis,Go,9,Oracle Java SE 8
+E00221,Abigail Reed,Python,6,CompTIA Security+
+E00225,Brandy Harris,JavaScript,8,Oracle Java SE 8
+E00228,Ms. Denise Townsend MD,C++,7,CompTIA Security+
+E00230,Jason Shaw,Python,9,Oracle Java SE 8
+E00232,Kyle Preston,Python,7,Oracle Java SE 8
+E00233,Justin Castillo,Go,9,CompTIA Security+
+E00235,Andrea Franklin,Java,10,Oracle Java SE 8
+E00236,Amy Phillips,C++,6,Oracle Java SE 8
+E00237,John Hill,Go,2,Oracle Java SE 8
+E00239,Randy Cuevas,Java,8,CompTIA Security+
+E00241,Laura Duran,Java,7,Oracle Java SE 8
+E00244,Lynn Sanchez,Go,3,Oracle Java SE 8
+E00245,Lindsay Heath,Python,7,Oracle Java SE 8
+E00247,Derek Ayala,Go,7,CompTIA Security+
+E00249,John Rogers,C++,10,Oracle Java SE 8
+E00251,Catherine Mcbride,JavaScript,3,CompTIA Security+
+E00255,Natalie Caldwell,Go,9,Oracle Java SE 8
+E00258,Tanya Rodriguez,Java,7,Oracle Java SE 8
+E00262,Mathew Mann,Go,10,Oracle Java SE 8
+E00264,Ashley Holmes,Python,7,CompTIA Security+
+E00265,John Myers,Python,5,CompTIA Security+
+E00266,Daniel Morris,Go,2,Oracle Java SE 8
+E00269,Nancy Kerr,Java,3,CompTIA Security+
+E00273,Clinton Taylor,Go,6,CompTIA Security+
+E00281,Laura Barnes,C++,6,Oracle Java SE 8
+E00285,Theresa Shaw,C++,4,Oracle Java SE 8
+E00291,Joanna Brown,JavaScript,9,Oracle Java SE 8
+E00292,Sandra Reynolds,JavaScript,4,CompTIA Security+
+E00293,Jennifer Freeman,JavaScript,7,CompTIA Security+
+E00297,Tiffany Nguyen,Java,4,CompTIA Security+
+E00298,Debbie Fuller,JavaScript,7,CompTIA Security+
+E00299,Erica Arnold,Python,8,Oracle Java SE 8
+E00300,Victoria Calderon,Python,8,CompTIA Security+
+E00302,Mathew Flores,Go,2,CompTIA Security+
+E00303,Colin Lutz,Go,6,Oracle Java SE 8
+E00306,Gloria Pham,C++,2,Oracle Java SE 8
+E00311,Mary Banks,Python,3,Oracle Java SE 8
+E00319,Christopher Stark,Python,4,CompTIA Security+
+E00323,Carly Rivera,C++,10,Oracle Java SE 8
+E00325,Rachel Yoder,Java,8,Oracle Java SE 8
+E00326,Blake Brown,C++,10,Oracle Java SE 8
+E00333,John Horn,JavaScript,2,Oracle Java SE 8
+E00334,Susan Cook,Go,2,Oracle Java SE 8
+E00336,Mrs. Melissa Robinson PhD,JavaScript,10,Oracle Java SE 8
+E00339,Gregory Phillips,Java,2,Oracle Java SE 8
+E00340,Aaron Watts,Go,7,CompTIA Security+
+E00342,Brent Carter,C++,9,Oracle Java SE 8
+E00343,Haley Schneider,JavaScript,8,Oracle Java SE 8
+E00344,Robert Torres,Python,6,Oracle Java SE 8
+E00348,Jason Stone,JavaScript,5,CompTIA Security+
+E00350,Ashley Kelly,Python,10,CompTIA Security+
+E00351,Tyler Sanchez,Go,2,Oracle Java SE 8
+E00352,Samuel Fisher,Python,8,CompTIA Security+
+E00353,Jessica Zamora,Java,10,CompTIA Security+
+E00354,Andrew Mccoy,Java,10,Oracle Java SE 8
+E00356,Alice Hicks,JavaScript,10,Oracle Java SE 8
+E00357,Linda Todd,Python,10,Oracle Java SE 8
+E00358,Kara Harris,Java,5,Oracle Java SE 8
+E00360,Crystal Austin,Java,2,CompTIA Security+
+E00365,Glenn Browning,C++,3,CompTIA Security+
+E00366,Steven Castillo,Go,10,CompTIA Security+
+E00368,John Hansen,C++,9,CompTIA Security+
+E00370,Stephanie Martin,JavaScript,5,CompTIA Security+
+E00371,Matthew Anderson,Python,7,CompTIA Security+
+E00372,Holly Fernandez,C++,4,CompTIA Security+
+E00374,Nichole Gomez,Java,5,Oracle Java SE 8
+E00375,Mitchell Nelson,C++,8,CompTIA Security+
+E00376,James Castro,Go,10,CompTIA Security+
+E00377,Tanner Williams,C++,5,Oracle Java SE 8
+E00388,Willie Bird,JavaScript,4,Oracle Java SE 8
+E00390,Kenneth Mason,C++,5,CompTIA Security+
+E00391,Eric Cruz,Go,6,CompTIA Security+
+E00392,Dylan Tran,Go,7,CompTIA Security+
+E00393,Darryl Navarro,Go,10,Oracle Java SE 8
+E00395,Sierra Jimenez,JavaScript,8,CompTIA Security+
+E00396,Kelly Singleton,C++,9,Oracle Java SE 8
+E00400,Allison Harrison,Go,6,CompTIA Security+
+E00405,Adam Tucker,Java,5,Oracle Java SE 8
+E00406,Mathew Roberts,C++,7,Oracle Java SE 8
+E00407,Stacy Garrison,C++,4,CompTIA Security+
+E00408,Kyle Chang,Java,8,CompTIA Security+
+E00410,Samantha Solomon,JavaScript,2,CompTIA Security+
+E00412,Grant Peterson,JavaScript,10,CompTIA Security+
+E00413,Paul Kennedy,C++,10,CompTIA Security+
+E00415,Michael Wilson,JavaScript,5,Oracle Java SE 8
+E00416,Justin Owens,Java,5,CompTIA Security+
+E00420,Mary Ford,JavaScript,2,CompTIA Security+
+E00422,David Mills,C++,4,Oracle Java SE 8
+E00423,Richard Perry,Java,9,Oracle Java SE 8
+E00427,Thomas Bishop,JavaScript,10,Oracle Java SE 8
+E00428,Matthew Scott,C++,8,Oracle Java SE 8
+E00430,Debra Sanchez,C++,4,CompTIA Security+
+E00435,Mia King,Java,2,CompTIA Security+
+E00439,Shannon Moon,JavaScript,10,Oracle Java SE 8
+E00440,Hunter Austin,Java,9,CompTIA Security+
+E00443,Paul Lewis,Go,5,CompTIA Security+
+E00446,Sydney Cohen,JavaScript,3,CompTIA Security+
+E00448,Barbara Roberts,JavaScript,4,CompTIA Security+
+E00449,Dawn Hays,Go,3,Oracle Java SE 8
+E00450,Christine Davis,C++,2,Oracle Java SE 8
+E00451,Jack Martin,C++,5,Oracle Java SE 8
+E00452,Evan Armstrong,Python,4,CompTIA Security+
+E00453,Melissa Cruz,C++,9,CompTIA Security+
+E00455,Danielle Thomas,Python,5,CompTIA Security+
+E00456,Joshua Henry,Java,8,CompTIA Security+
+E00458,Richard Carter,Go,2,CompTIA Security+
+E00459,Felicia Page,Java,10,CompTIA Security+
+E00460,Samuel Roach,Python,4,CompTIA Security+
+E00463,Kevin Phillips,Go,8,Oracle Java SE 8
+E00464,Jeremy Mcbride,Go,9,Oracle Java SE 8
+E00465,Terri Charles,Go,6,CompTIA Security+
+E00466,Crystal Stout,Java,7,CompTIA Security+
+E00467,Kevin Good,Go,4,Oracle Java SE 8
+E00471,Jenna White,Python,5,Oracle Java SE 8
+E00472,Annette Pham,Python,4,Oracle Java SE 8
+E00473,Brandy Thomas,JavaScript,8,CompTIA Security+
+E00476,Jacqueline Cruz,Java,9,CompTIA Security+
+E00479,John Oliver,Java,5,Oracle Java SE 8
+E00487,Lisa Flynn,JavaScript,7,Oracle Java SE 8
+E00489,Mason Prince,Java,9,Oracle Java SE 8
+E00492,Michael Schultz,Java,4,Oracle Java SE 8
+E00493,Brett Barron,C++,6,CompTIA Security+
+E00494,Tamara Stephens,Java,5,Oracle Java SE 8
+E00495,Carl Rodriguez,Java,6,Oracle Java SE 8
+E00497,Steven Fleming,C++,2,CompTIA Security+
+E00499,David Baker,JavaScript,6,Oracle Java SE 8
+E00503,Mary Kemp,Go,7,Oracle Java SE 8
+E00504,Gregory Carpenter,Java,5,Oracle Java SE 8
+E00506,James Turner,C++,6,Oracle Java SE 8
+E00509,Mary Burns,C++,3,CompTIA Security+
+E00510,Patricia Lawrence,Go,5,Oracle Java SE 8
+E00513,Jay Johnson,Go,8,CompTIA Security+
+E00517,Juan Lucas,Python,3,CompTIA Security+
+E00518,Emily Ibarra,Python,10,CompTIA Security+
+E00519,Patricia Mcneil,C++,10,Oracle Java SE 8
+E00520,Dean Bennett,C++,6,CompTIA Security+
+E00521,Lisa Jimenez,C++,5,Oracle Java SE 8
+E00522,Charles Mitchell,JavaScript,4,CompTIA Security+
+E00527,Donna Perez,Java,3,CompTIA Security+
+E00529,Timothy Thompson,Go,10,CompTIA Security+
+E00530,Angela Hunt,Java,6,Oracle Java SE 8
+E00531,Samantha Daniel,Java,8,Oracle Java SE 8
+E00532,Fernando Weeks,Go,10,CompTIA Security+
+E00534,Anthony White,Go,3,CompTIA Security+
+E00535,Kristy Gardner,Python,9,Oracle Java SE 8
+E00537,Danielle Mckinney,Go,7,CompTIA Security+
+E00539,Tony Thompson,JavaScript,10,Oracle Java SE 8
+E00540,Jordan Garcia,Go,3,CompTIA Security+
+E00543,Cassandra Clements,Python,5,Oracle Java SE 8
+E00544,Ellen Sanchez,Java,10,CompTIA Security+
+E00548,Fernando Mclaughlin,C++,8,CompTIA Security+
+E00549,Leslie Evans,Java,4,CompTIA Security+
+E00551,Danielle Johnson,Python,4,CompTIA Security+
+E00553,Lori Wilkins,JavaScript,3,Oracle Java SE 8
+E00555,Breanna Mcfarland,Python,6,Oracle Java SE 8
+E00556,Daniel Murray,Java,10,CompTIA Security+
+E00558,Karen Johnson,C++,7,Oracle Java SE 8
+E00559,Johnny Harding,Java,2,Oracle Java SE 8
+E00565,Brett Rogers,C++,3,CompTIA Security+
+E00568,Melissa Marshall,JavaScript,10,Oracle Java SE 8
+E00571,Andrew Flores,JavaScript,7,Oracle Java SE 8
+E00572,Dawn Daniels,Python,5,CompTIA Security+
+E00574,Felicia Baker,C++,3,CompTIA Security+
+E00576,Lindsay Lee,JavaScript,9,Oracle Java SE 8
+E00577,Theresa Gill,JavaScript,3,Oracle Java SE 8
+E00580,Erica Simmons,JavaScript,10,CompTIA Security+
+E00582,Daniel Thomas,Java,6,Oracle Java SE 8
+E00583,Angela Anderson,Python,4,CompTIA Security+
+E00584,Warren Nash,Python,9,CompTIA Security+
+E00586,Amanda Johnson,Go,5,CompTIA Security+
+E00587,Robert Patel,Go,9,CompTIA Security+
+E00588,Brian Robertson,Java,2,CompTIA Security+
+E00589,Kimberly Saunders,C++,8,Oracle Java SE 8
+E00590,Colleen Kemp,Java,9,CompTIA Security+
+E00591,Shelby Freeman,Java,9,Oracle Java SE 8
+E00592,Michael Hamilton,Go,9,CompTIA Security+
+E00597,Justin Solomon,JavaScript,3,CompTIA Security+
+E00598,Thomas Bullock,Python,9,Oracle Java SE 8
+E00599,Joshua Perry,JavaScript,7,Oracle Java SE 8
+E00601,Mrs. Kelsey Johnson,JavaScript,4,CompTIA Security+
+E00602,Elizabeth Humphrey,Java,4,Oracle Java SE 8
+E00603,Toni Anderson,C++,6,Oracle Java SE 8
+E00604,Richard Lee,JavaScript,7,CompTIA Security+
+E00605,Angela Hernandez,Python,10,CompTIA Security+
+E00608,Maria Freeman,Java,7,Oracle Java SE 8
+E00613,Kathryn Butler,Go,8,CompTIA Security+
+E00615,John Miller,Go,9,CompTIA Security+
+E00617,Dennis Thomas,Java,2,CompTIA Security+
+E00618,Jessica Murphy,Go,2,Oracle Java SE 8
+E00619,Christopher Roberts,JavaScript,10,Oracle Java SE 8
+E00620,Jason Martin,Java,6,Oracle Java SE 8
+E00621,Antonio Vasquez,C++,2,CompTIA Security+
+E00622,John Carr,Go,6,CompTIA Security+
+E00623,Crystal Duncan,Java,2,CompTIA Security+
+E00624,Steven Wilson,C++,4,Oracle Java SE 8
+E00628,Shawn Mcdaniel,C++,5,Oracle Java SE 8
+E00631,Stephen Adams,JavaScript,5,Oracle Java SE 8
+E00632,Mandy Cochran,Python,4,Oracle Java SE 8
+E00633,Timothy Wheeler,JavaScript,5,CompTIA Security+
+E00636,Maria Wang,Java,2,CompTIA Security+
+E00640,Jesse Mitchell V,JavaScript,7,Oracle Java SE 8
+E00641,Angelica Hubbard,Java,6,CompTIA Security+
+E00642,Megan Hall,Java,10,Oracle Java SE 8
+E00644,Stephen Sweeney,Python,7,CompTIA Security+
+E00646,Veronica Mooney,Python,4,Oracle Java SE 8
+E00649,Maria Morton,Java,9,CompTIA Security+
+E00650,Sharon Jones,JavaScript,9,CompTIA Security+
+E00653,Matthew Anderson,Go,3,CompTIA Security+
+E00656,Joseph Espinoza,C++,6,Oracle Java SE 8
+E00658,Kelly Wang,Go,7,CompTIA Security+
+E00661,April Becker,Go,5,CompTIA Security+
+E00663,Christopher Avery,Python,9,CompTIA Security+
+E00664,Phyllis Tucker,JavaScript,3,Oracle Java SE 8
+E00666,Jill Pennington,Python,7,CompTIA Security+
+E00668,Nicholas Lopez Jr.,Go,7,CompTIA Security+
+E00669,Kaitlyn Flores,Java,10,CompTIA Security+
+E00670,Darlene Tyler,Java,7,Oracle Java SE 8
+E00673,James Meza,Go,3,CompTIA Security+
+E00674,Michael Smith,Python,6,Oracle Java SE 8
+E00677,Michele Arnold,Python,10,CompTIA Security+
+E00680,Monica David,C++,10,CompTIA Security+
+E00682,Brady Gibson,Java,8,Oracle Java SE 8
+E00683,William Jackson,Java,10,Oracle Java SE 8
+E00685,Shannon Parks,C++,8,CompTIA Security+
+E00686,Lisa Singh,Go,7,Oracle Java SE 8
+E00692,Mark Lopez,Python,4,Oracle Java SE 8
+E00694,Ryan Mitchell,Java,6,CompTIA Security+
+E00698,Brianna Vang,Java,7,CompTIA Security+
+E00699,Mark Nguyen,Java,10,Oracle Java SE 8
+E00700,Stephanie Miller,Python,10,Oracle Java SE 8
+E00702,Carmen Arroyo,Java,2,CompTIA Security+
+E00703,Casey Curtis,Go,3,CompTIA Security+
+E00705,Anthony Garrison,Java,10,CompTIA Security+
+E00706,Mrs. Jessica Smith,Java,8,CompTIA Security+
+E00708,Cindy Alexander,JavaScript,9,CompTIA Security+
+E00710,Judith Cook,Java,5,Oracle Java SE 8
+E00713,Jennifer Nichols,Python,2,Oracle Java SE 8
+E00716,Mark Donovan,JavaScript,8,Oracle Java SE 8
+E00717,Holly Campbell,Go,7,CompTIA Security+
+E00719,Mark Jenkins,Python,5,CompTIA Security+
+E00720,Anthony Campbell,Go,4,Oracle Java SE 8
+E00721,Alicia Espinoza,Go,8,Oracle Java SE 8
+E00722,Angela Gonzalez,JavaScript,10,Oracle Java SE 8
+E00723,Taylor Turner,Go,10,CompTIA Security+
+E00725,Colin Hull,Python,8,CompTIA Security+
+E00726,Vicki Burnett,Java,10,CompTIA Security+
+E00731,Amy Parsons,Python,7,CompTIA Security+
+E00732,Debbie Wagner,Java,4,CompTIA Security+
+E00736,Ann Barajas,C++,3,CompTIA Security+
+E00738,Jennifer Campbell,Python,7,CompTIA Security+
+E00740,Terry Morales,Java,7,CompTIA Security+
+E00741,Austin Smith,Go,6,Oracle Java SE 8
+E00747,Zachary Graham,Go,10,Oracle Java SE 8
+E00749,Anna Williams,C++,4,CompTIA Security+
+E00750,Howard Miller,JavaScript,10,CompTIA Security+
+E00751,Crystal Jones,Java,9,CompTIA Security+
+E00754,Joseph Martin,JavaScript,9,CompTIA Security+
+E00757,Mark Cisneros,Java,7,Oracle Java SE 8
+E00758,Kyle Ramos,Python,9,Oracle Java SE 8
+E00759,Amy Ferguson,C++,2,Oracle Java SE 8
+E00761,Robert Peters,Python,5,Oracle Java SE 8
+E00762,Richard Rogers,C++,2,Oracle Java SE 8
+E00763,Teresa Wood,C++,9,CompTIA Security+
+E00765,Nancy Mosley,Python,10,CompTIA Security+
+E00766,John Meyers,C++,6,CompTIA Security+
+E00769,Christina Goodman,Java,6,CompTIA Security+
+E00770,Jennifer Bailey,Python,4,CompTIA Security+
+E00772,Edward Lee,Python,4,CompTIA Security+
+E00774,Tonya Colon,C++,9,CompTIA Security+
+E00776,Garrett Keith,Java,4,CompTIA Security+
+E00778,Sean Berry,Go,3,CompTIA Security+
+E00781,Jamie Young,Go,4,Oracle Java SE 8
+E00782,Sara Carroll,Python,7,Oracle Java SE 8
+E00785,Jennifer Lynch,JavaScript,6,CompTIA Security+
+E00789,James Cook,C++,7,Oracle Java SE 8
+E00790,Michael Fisher,Go,4,CompTIA Security+
+E00791,Christopher Young,C++,7,CompTIA Security+
+E00794,Gregory Flores,Go,9,Oracle Java SE 8
+E00795,Michael Frye,C++,5,CompTIA Security+
+E00798,Clayton Nielsen,Python,10,CompTIA Security+
+E00799,Nicholas Berry,C++,10,Oracle Java SE 8
+E00801,Mr. Steven Murillo,Python,6,CompTIA Security+
+E00803,Tracy Parsons,C++,10,Oracle Java SE 8
+E00805,Scott Shepard,Go,10,Oracle Java SE 8
+E00806,Randall Shepherd,C++,9,Oracle Java SE 8
+E00807,Catherine Thomas,Java,4,Oracle Java SE 8
+E00809,Maria Schmidt,JavaScript,5,CompTIA Security+
+E00812,Monique Roy,Java,6,CompTIA Security+
+E00813,Shelia Santiago,JavaScript,10,Oracle Java SE 8
+E00814,Kevin Mills,Java,9,CompTIA Security+
+E00816,Kerry Hawkins,Go,10,Oracle Java SE 8
+E00821,Jennifer Ramos,Go,7,Oracle Java SE 8
+E00824,Tanner Carey,C++,2,Oracle Java SE 8
+E00825,James Walls,Go,8,Oracle Java SE 8
+E00830,Ann Mcdonald,Go,3,Oracle Java SE 8
+E00837,Maurice Paul,JavaScript,6,Oracle Java SE 8
+E00840,Jennifer Cox,Go,8,CompTIA Security+
+E00841,Mario Hill,C++,6,Oracle Java SE 8
+E00842,John Mccoy,Go,3,CompTIA Security+
+E00844,Joan Roberts,Go,5,CompTIA Security+
+E00849,Gregory Martin,Python,9,CompTIA Security+
+E00852,Jordan Underwood,C++,9,Oracle Java SE 8
+E00853,William Jenkins,C++,2,Oracle Java SE 8
+E00856,Ashley Ray,JavaScript,9,CompTIA Security+
+E00858,Cindy Walker,Python,5,Oracle Java SE 8
+E00859,Kevin Rodriguez,C++,7,CompTIA Security+
+E00860,Kevin Sparks,JavaScript,8,CompTIA Security+
+E00862,Richard Hawkins,Python,8,CompTIA Security+
+E00863,Lisa Perry,Python,4,Oracle Java SE 8
+E00865,Melissa Moore,C++,5,Oracle Java SE 8
+E00866,Ryan Peterson,Java,3,Oracle Java SE 8
+E00867,Dawn Gonzalez,Python,10,CompTIA Security+
+E00868,Michael Reynolds,Go,4,Oracle Java SE 8
+E00870,Yvonne Savage,JavaScript,10,Oracle Java SE 8
+E00874,Kelly Howell,C++,9,Oracle Java SE 8
+E00877,Paul Davis,Python,10,Oracle Java SE 8
+E00879,Samantha Conner,Go,8,Oracle Java SE 8
+E00881,Dr. April Lowe,Go,9,CompTIA Security+
+E00883,Amanda Burch,JavaScript,3,Oracle Java SE 8
+E00885,James Newman,Go,4,Oracle Java SE 8
+E00886,Valerie Zhang,Python,7,Oracle Java SE 8
+E00892,Jose Henry,Go,7,CompTIA Security+
+E00897,Stephanie Rodriguez MD,Python,10,CompTIA Security+
+E00901,Ashley Carson,JavaScript,8,Oracle Java SE 8
+E00902,Allen Berry,C++,6,CompTIA Security+
+E00903,Ashley Bell,C++,8,Oracle Java SE 8
+E00904,Alyssa Keller,JavaScript,9,Oracle Java SE 8
+E00906,Jonathan Gillespie,Go,7,CompTIA Security+
+E00907,Daniel Phillips,Python,2,CompTIA Security+
+E00910,Ashley Ortiz MD,C++,8,CompTIA Security+
+E00911,Kimberly Simmons,Go,10,CompTIA Security+
+E00913,Kelsey Norris,Python,6,CompTIA Security+
+E00915,Kevin Clark,Python,6,CompTIA Security+
+E00918,Gregg Tran,Go,10,CompTIA Security+
+E00919,Madeline Noble,JavaScript,8,CompTIA Security+
+E00922,Luke Bird,Go,4,CompTIA Security+
+E00924,Stacy Rodriguez,Go,3,CompTIA Security+
+E00927,Jessica Walton,Python,4,Oracle Java SE 8
+E00928,Chelsea Davis,JavaScript,9,Oracle Java SE 8
+E00929,Debra Baker,Python,4,Oracle Java SE 8
+E00932,Nicholas Berry,Go,7,Oracle Java SE 8
+E00934,Juan Foster,Go,2,CompTIA Security+
+E00935,Katherine Gillespie,JavaScript,9,CompTIA Security+
+E00936,John Alexander,Java,10,CompTIA Security+
+E00937,Mark Mosley,Python,10,CompTIA Security+
+E00938,John Ryan,Go,7,Oracle Java SE 8
+E00940,Michael Mccoy,Java,4,CompTIA Security+
+E00942,Brian Soto,Go,4,CompTIA Security+
+E00944,Richard Mosley,Java,5,CompTIA Security+
+E00946,James Thompson,JavaScript,5,Oracle Java SE 8
+E00947,Matthew Harmon,C++,9,Oracle Java SE 8
+E00951,Benjamin Schaefer,Java,9,CompTIA Security+
+E00952,Gregory Soto,Java,8,Oracle Java SE 8
+E00954,Victor Stevenson,Go,6,Oracle Java SE 8
+E00959,Jamie Owen,Python,4,CompTIA Security+
+E00960,Destiny Roth DDS,Java,8,CompTIA Security+
+E00961,Michael Mayer,Java,10,CompTIA Security+
+E00962,Kim Gordon,JavaScript,10,Oracle Java SE 8
+E00964,Lori Elliott,Go,4,CompTIA Security+
+E00966,Madeline Jones,C++,4,Oracle Java SE 8
+E00968,Claire Morrow,Python,4,CompTIA Security+
+E00969,Rachel Hernandez,Go,5,Oracle Java SE 8
+E00974,Amanda Johnson,JavaScript,2,CompTIA Security+
+E00975,Reginald Smith,Java,4,CompTIA Security+
+E00977,Amber Cooper,C++,10,CompTIA Security+
+E00979,Kelly Erickson,Python,9,CompTIA Security+
+E00983,Kristin Gross,Go,5,CompTIA Security+
+E00987,Douglas Strickland,Java,5,CompTIA Security+
+E00991,Amber Salinas,Go,9,CompTIA Security+
+E00993,Amy Fields,Java,7,Oracle Java SE 8
+E00994,Sarah Lee,Python,4,Oracle Java SE 8
+E00995,Jodi Byrd,Java,9,Oracle Java SE 8
+E00997,Christian Johnson,C++,5,CompTIA Security+
+E01004,Gregory Jones,Java,2,Oracle Java SE 8
+E01005,Stephanie Costa,Python,5,Oracle Java SE 8
+E01012,Sarah Bowen,JavaScript,7,Oracle Java SE 8
+E01013,Kimberly Riley,Go,4,Oracle Java SE 8
+E01017,Kerry Martinez,C++,3,Oracle Java SE 8
+E01018,Megan Chung,JavaScript,5,Oracle Java SE 8
+E01020,John Collins,C++,8,Oracle Java SE 8
+E01021,Katie Clark,Go,2,CompTIA Security+
+E01026,Maria Neal,JavaScript,10,CompTIA Security+
+E01027,Brian Stevens,Go,10,CompTIA Security+
+E01032,Howard Hernandez,Python,9,CompTIA Security+
+E01038,Carol Clark,JavaScript,9,CompTIA Security+
+E01039,Brad Washington,C++,7,CompTIA Security+
+E01041,Rebecca Diaz,JavaScript,3,CompTIA Security+
+E01042,Eric Johnson,Go,6,Oracle Java SE 8
+E01043,Jacqueline Hodges,Python,8,Oracle Java SE 8
+E01045,Janet Jones,Python,10,CompTIA Security+
+E01049,Betty Chapman,Java,6,Oracle Java SE 8
+E01050,Julia Castillo,JavaScript,6,Oracle Java SE 8
+E01052,Holly Gibson,Java,5,Oracle Java SE 8
+E01056,Marissa Bennett,C++,9,Oracle Java SE 8
+E01057,Anne Jackson,C++,5,Oracle Java SE 8
+E01058,Mrs. Danielle Rodriguez DDS,JavaScript,8,Oracle Java SE 8
+E01060,Walter Meyer,Go,10,CompTIA Security+
+E01062,Christina Ball,C++,6,Oracle Java SE 8
+E01064,Samantha West,JavaScript,6,Oracle Java SE 8
+E01068,Katelyn Garcia,Python,6,Oracle Java SE 8
+E01072,Jonathan Clark,Python,6,Oracle Java SE 8
+E01073,Brittany Hernandez,JavaScript,2,Oracle Java SE 8
+E01074,Carrie Fletcher,Java,10,Oracle Java SE 8
+E01075,Kelsey Martin,C++,3,Oracle Java SE 8
+E01076,Jasmine Mitchell,Java,9,Oracle Java SE 8
+E01078,Angela Williams DDS,Java,10,Oracle Java SE 8
+E01079,Mary Schroeder,Python,2,CompTIA Security+
+E01083,Angela Roman,Python,2,Oracle Java SE 8
+E01084,Mark Santos,C++,9,CompTIA Security+
+E01087,Philip Rowe,C++,7,Oracle Java SE 8
+E01088,Brett Henderson,JavaScript,5,CompTIA Security+
+E01089,Chloe Hernandez,Go,6,CompTIA Security+
+E01090,Kimberly Webb,Java,3,Oracle Java SE 8
+E01092,Jeffrey Cook,JavaScript,3,CompTIA Security+
+E01093,Ricky Murphy,Python,8,CompTIA Security+
+E01094,Tiffany Tanner,Python,10,Oracle Java SE 8
+E01095,Michele Spencer,C++,7,CompTIA Security+
+E01096,Karen Cook,Python,9,CompTIA Security+
+E01097,Paul Meadows,Python,7,Oracle Java SE 8
+E01101,Meagan Mack,Python,8,CompTIA Security+
+E01102,Christopher Gonzalez,JavaScript,4,Oracle Java SE 8
+E01106,Vincent Allen,Python,2,CompTIA Security+
+E01108,Kristen Henderson,JavaScript,10,Oracle Java SE 8
+E01109,Margaret Sherman,JavaScript,6,Oracle Java SE 8
+E01113,Nicole Smith,Go,3,Oracle Java SE 8
+E01114,Tara Velasquez,Go,4,CompTIA Security+
+E01115,Natalie Snyder,JavaScript,4,CompTIA Security+
+E01116,Kristen Jackson,C++,6,Oracle Java SE 8
+E01118,Renee Thornton,Java,6,CompTIA Security+
+E01119,Deborah Barnes,Go,2,Oracle Java SE 8
+E01122,Clinton Carroll,C++,8,Oracle Java SE 8
+E01123,Mark Jenkins,Python,8,CompTIA Security+
+E01125,Emma Rhodes MD,JavaScript,3,CompTIA Security+
+E01128,Ashlee James,Go,5,CompTIA Security+
+E01129,Harry Paul,Go,8,CompTIA Security+
+E01130,Kelli Davis,Java,9,Oracle Java SE 8
+E01131,Linda Clark,Java,6,Oracle Java SE 8
+E01135,Gary Brewer,Go,3,Oracle Java SE 8
+E01136,Katherine Bautista,JavaScript,3,Oracle Java SE 8
+E01138,Jordan Eaton,Python,6,CompTIA Security+
+E01139,Daniel James,C++,5,Oracle Java SE 8
+E01140,Olivia Smith,Go,4,CompTIA Security+
+E01141,Charles Edwards,Python,3,CompTIA Security+
+E01144,David Christian,Go,6,CompTIA Security+
+E01146,Eric Peterson,Go,2,CompTIA Security+
+E01148,Mrs. Angela Ellis,Python,6,CompTIA Security+
+E01150,Matthew Stone,C++,6,Oracle Java SE 8
+E01151,Emily Young,C++,8,CompTIA Security+
+E01152,Amanda Lynch,Python,10,Oracle Java SE 8
+E01153,Alexa Fields,C++,10,CompTIA Security+
+E01154,Courtney Andrews,Python,8,Oracle Java SE 8
+E01161,Henry Robinson,Java,9,CompTIA Security+
+E01162,Cheryl Sparks,Python,4,CompTIA Security+
+E01164,Daniel Garner,Go,10,Oracle Java SE 8
+E01165,Edward Rios,C++,5,Oracle Java SE 8
+E01167,Paul Adams,JavaScript,5,CompTIA Security+
+E01168,Maria Tucker,C++,10,Oracle Java SE 8
+E01169,Gabriella Johnson,C++,4,Oracle Java SE 8
+E01170,Alexander Campbell,Python,9,CompTIA Security+
+E01171,Linda Burton,Go,7,Oracle Java SE 8
+E01173,John Martin,Python,10,Oracle Java SE 8
+E01174,Austin Hardy,C++,5,Oracle Java SE 8
+E01175,David Lara,Java,5,Oracle Java SE 8
+E01178,Walter Holloway,JavaScript,7,Oracle Java SE 8
+E01179,Christopher Hardin,Go,10,Oracle Java SE 8
+E01181,Amanda Williams,Python,7,Oracle Java SE 8
+E01186,Ashley Williams,C++,7,CompTIA Security+
+E01190,Tanya Munoz,Go,5,Oracle Java SE 8
+E01191,Arthur Johnson,JavaScript,5,CompTIA Security+
+E01193,Margaret Mccullough,Go,7,CompTIA Security+
+E01196,Zachary Vargas,JavaScript,8,Oracle Java SE 8
+E01197,Teresa Keith,Python,4,CompTIA Security+
+E01199,Katherine Conley,Java,6,Oracle Java SE 8
+E01200,Amy Lopez,Java,2,Oracle Java SE 8
+E01201,Anthony Lindsey,Go,10,CompTIA Security+
+E01202,Robert Soto,Go,7,Oracle Java SE 8
+E01203,Sarah Hill,Java,4,Oracle Java SE 8
+E01204,Jack Harris,C++,9,CompTIA Security+
+E01205,Kathryn Wallace,Go,9,Oracle Java SE 8
+E01210,Gabrielle Wagner,Python,9,Oracle Java SE 8
+E01211,Michael Hensley,Go,5,Oracle Java SE 8
+E01212,Anne Daniels,C++,7,Oracle Java SE 8
+E01215,Keith Cervantes,Java,9,Oracle Java SE 8
+E01219,Cheryl Vargas,Python,9,CompTIA Security+
+E01227,Andrew Boyd,Java,2,CompTIA Security+
+E01230,Lisa Lawrence,C++,3,CompTIA Security+
+E01235,Samuel Griffin,Go,7,Oracle Java SE 8
+E01236,Dennis Donaldson,Java,4,CompTIA Security+
+E01237,Jason Mccarthy,Go,10,CompTIA Security+
+E01241,Robert Harper,Go,8,CompTIA Security+
+E01242,Kendra Nolan,Go,6,CompTIA Security+
+E01243,Ryan Koch,Go,5,Oracle Java SE 8
+E01244,Allen Juarez,JavaScript,5,CompTIA Security+
+E01245,Shawn Pham,C++,2,CompTIA Security+
+E01246,Darrell Downs,Java,6,CompTIA Security+
+E01251,Jason Gillespie,Go,8,Oracle Java SE 8
+E01253,Marcia Smith,JavaScript,7,CompTIA Security+
+E01254,Michael Stevens,Java,2,CompTIA Security+
+E01255,Victor Murphy,Python,2,CompTIA Security+
+E01256,Emily Hernandez,Java,10,Oracle Java SE 8
+E01257,Todd Jensen,JavaScript,2,Oracle Java SE 8
+E01258,Scott Gray,JavaScript,9,Oracle Java SE 8
+E01259,Jeffrey Rodriguez,Java,5,CompTIA Security+
+E01261,John Ferguson,Python,2,Oracle Java SE 8
+E01262,Tamara Clark,JavaScript,6,Oracle Java SE 8
+E01265,Amber Reid,Java,3,CompTIA Security+
+E01268,Daniel Baxter,Go,7,CompTIA Security+
+E01269,Jennifer Williams,Go,3,Oracle Java SE 8
+E01276,Jennifer Anderson,C++,4,CompTIA Security+
+E01277,Bradley Davis,JavaScript,6,Oracle Java SE 8
+E01278,Dana Powers,C++,2,CompTIA Security+
+E01280,Lisa Meyer,Python,8,Oracle Java SE 8
+E01281,George Ruiz,JavaScript,6,CompTIA Security+
+E01282,Catherine Taylor,JavaScript,7,CompTIA Security+
+E01288,Miranda Rubio,JavaScript,4,Oracle Java SE 8
+E01290,Cynthia Murphy,Python,6,CompTIA Security+
+E01292,Kristin Ruiz,Python,3,CompTIA Security+
+E01293,Kenneth Sellers,Python,6,CompTIA Security+
+E01295,Christopher Coleman,Python,5,Oracle Java SE 8
+E01298,Jared Huff,C++,4,CompTIA Security+
+E01300,Marcia Harrison,C++,5,Oracle Java SE 8
+E01303,Marissa Compton,Java,10,Oracle Java SE 8
+E01305,Thomas Anderson,JavaScript,8,CompTIA Security+
+E01306,Ryan Parker,JavaScript,8,CompTIA Security+
+E01307,Kimberly Wu,JavaScript,9,CompTIA Security+
+E01312,Christopher Johnson,Go,2,CompTIA Security+
+E01315,Mrs. Janice Levy PhD,Java,4,CompTIA Security+
+E01316,Kristopher Dominguez,Go,3,CompTIA Security+
+E01318,Paul Smith,Python,8,Oracle Java SE 8
+E01319,Gregory Stephens,C++,2,CompTIA Security+
+E01322,James Davis,Java,9,CompTIA Security+
+E01323,Jennifer Villegas,JavaScript,5,CompTIA Security+
+E01324,Brian Robinson,Python,3,CompTIA Security+
+E01329,Jacob Hernandez,Python,7,CompTIA Security+
+E01331,Cindy Jackson,Go,4,Oracle Java SE 8
+E01332,Jonathan Blanchard,Python,2,Oracle Java SE 8
+E01335,Jeffrey Cruz,C++,3,Oracle Java SE 8
+E01338,Michelle Miller,Go,4,CompTIA Security+
+E01339,Danielle Martin,Python,9,Oracle Java SE 8
+E01340,Kelly Horton,Go,6,Oracle Java SE 8
+E01344,Aaron Sherman,C++,4,CompTIA Security+
+E01346,Jessica Rich,Go,9,CompTIA Security+
+E01347,Steven Acosta,JavaScript,6,Oracle Java SE 8
+E01350,Michael Smith,Java,7,Oracle Java SE 8
+E01354,Lisa Peterson,Java,9,CompTIA Security+
+E01355,Timothy Peterson,Go,10,Oracle Java SE 8
+E01358,Margaret Salazar,Go,8,Oracle Java SE 8
+E01360,Kelsey Perez,Python,7,CompTIA Security+
+E01363,Barbara Hopkins,Java,5,CompTIA Security+
+E01364,Heidi Brooks,Python,2,CompTIA Security+
+E01365,Robert Davis,Go,3,CompTIA Security+
+E01367,Scott Cantu,JavaScript,3,Oracle Java SE 8
+E01368,Jacob Jones,JavaScript,10,CompTIA Security+
+E01369,Kelly Washington,Python,8,Oracle Java SE 8
+E01370,Jennifer Garza,Go,2,Oracle Java SE 8
+E01371,Leonard Myers,Python,5,Oracle Java SE 8
+E01373,Samantha Mcdowell,Python,6,CompTIA Security+
+E01374,Mark Fischer,C++,5,Oracle Java SE 8
+E01375,Katelyn White,Go,6,CompTIA Security+
+E01376,Benjamin Moran,Go,5,Oracle Java SE 8
+E01377,Jeffrey Gutierrez,Go,7,CompTIA Security+
+E01380,Michael Turner,C++,10,Oracle Java SE 8
+E01381,Melissa Lee,Go,3,Oracle Java SE 8
+E01383,Amber Williams,JavaScript,6,Oracle Java SE 8
+E01384,Matthew Cowan,Java,6,Oracle Java SE 8
+E01385,Mrs. Bethany Sanders MD,C++,9,Oracle Java SE 8
+E01388,Bryan Mckay,JavaScript,9,CompTIA Security+
+E01389,Darrell Washington,Java,5,Oracle Java SE 8
+E01396,Savannah Baxter,Python,2,CompTIA Security+
+E01398,Brian Butler,Python,5,Oracle Java SE 8
+E01400,John Barrett,Python,9,CompTIA Security+
+E01402,Travis Bentley,Go,8,Oracle Java SE 8
+E01405,Kaitlyn Marks,Go,3,Oracle Java SE 8
+E01406,Daniel Turner,C++,4,Oracle Java SE 8
+E01407,Heather Russell,Go,8,CompTIA Security+
+E01409,Travis Cummings,Python,2,Oracle Java SE 8
+E01410,Sandra Christensen,Java,8,Oracle Java SE 8
+E01414,Robert Solis,Python,4,CompTIA Security+
+E01415,Sierra Williams,Java,2,CompTIA Security+
+E01417,Dawn Jimenez,Java,5,CompTIA Security+
+E01424,Wanda Smith,C++,7,CompTIA Security+
+E01428,Robert Stokes MD,Java,10,Oracle Java SE 8
+E01433,Natalie Weaver,Python,6,CompTIA Security+
+E01435,Linda Wilson,C++,7,CompTIA Security+
+E01436,Courtney Grant,JavaScript,3,Oracle Java SE 8
+E01437,Brian Beasley,JavaScript,5,CompTIA Security+
+E01440,Nicholas Lee,C++,3,CompTIA Security+
+E01441,Edward Diaz,Go,4,CompTIA Security+
+E01444,Hannah Fischer,Java,3,CompTIA Security+
+E01448,Tim Shannon DDS,Go,5,Oracle Java SE 8
+E01451,Angela Norton,C++,5,Oracle Java SE 8
+E01457,Michael Richards,Python,7,Oracle Java SE 8
+E01460,Timothy Friedman,Java,4,CompTIA Security+
+E01463,Kelly Fleming,Java,10,CompTIA Security+
+E01467,Elizabeth Weaver,Go,5,Oracle Java SE 8
+E01471,Jennifer Thomas,Python,4,Oracle Java SE 8
+E01472,Nancy Avila,Java,9,Oracle Java SE 8
+E01474,Barbara Owens,Java,2,Oracle Java SE 8
+E01476,Misty Wilkerson,JavaScript,5,CompTIA Security+
+E01478,Caleb Reyes,JavaScript,6,CompTIA Security+
+E01480,Cindy Gutierrez,C++,9,Oracle Java SE 8
+E01482,Lisa Watts,C++,10,CompTIA Security+
+E01485,Tyler Gomez,Java,10,Oracle Java SE 8
+E01486,Charles Turner,JavaScript,2,Oracle Java SE 8
+E01488,Johnny Conner,Go,5,Oracle Java SE 8
+E01491,Angel Jones,Go,5,Oracle Java SE 8
+E01497,Patrick White,Python,10,CompTIA Security+
+E01505,Dennis Page Jr.,Go,6,Oracle Java SE 8
+E01506,Brandy Miller,Java,3,Oracle Java SE 8
+E01507,Amber Perkins,Go,4,CompTIA Security+
+E01509,Andrew Ball,C++,7,Oracle Java SE 8
+E01510,Megan Cox,Go,6,CompTIA Security+
+E01512,Scott Ruiz,Python,2,Oracle Java SE 8
+E01513,Angelica Nunez,Java,9,CompTIA Security+
+E01517,Kelly Mcintosh,JavaScript,5,Oracle Java SE 8
+E01520,Anthony Gibbs,Go,2,CompTIA Security+
+E01521,Kathy Berger,JavaScript,9,Oracle Java SE 8
+E01522,Nicholas Steele,Python,3,Oracle Java SE 8
+E01523,Sara Norman,Go,3,CompTIA Security+
+E01525,April Sullivan,C++,3,Oracle Java SE 8
+E01526,Daniel Haynes,JavaScript,4,Oracle Java SE 8
+E01527,Beth Baker,C++,8,CompTIA Security+
+E01530,Jordan Deleon,Go,4,CompTIA Security+
+E01533,Drew Howell,Python,3,Oracle Java SE 8
+E01534,Robert Peterson,Python,2,CompTIA Security+
+E01539,Ashley Kennedy,Python,8,CompTIA Security+
+E01540,Stephanie Nichols,Python,7,Oracle Java SE 8
+E01543,Ashley Griffith,Python,10,Oracle Java SE 8
+E01545,Keith Schmitt,Go,5,Oracle Java SE 8
+E01551,Barry Powell,Go,6,CompTIA Security+
+E01556,Anthony Smith,Java,5,Oracle Java SE 8
+E01563,Richard Petersen,Go,3,CompTIA Security+
+E01565,Kaylee Gonzales,Go,6,CompTIA Security+
+E01568,Mark Peterson,Python,10,CompTIA Security+
+E01569,Jason Wilson,Go,7,CompTIA Security+
+E01571,Matthew Mann,JavaScript,7,CompTIA Security+
+E01572,Ashley Adams,Go,6,Oracle Java SE 8
+E01575,Mr. Ethan Daniels,Java,4,CompTIA Security+
+E01576,Mary Wagner,Java,9,Oracle Java SE 8
+E01577,Raymond Wallace,Python,6,CompTIA Security+
+E01578,Holly Hill,Java,9,Oracle Java SE 8
+E01582,Carolyn Baldwin,JavaScript,4,Oracle Java SE 8
+E01583,Jessica Robinson,JavaScript,9,CompTIA Security+
+E01587,Angel Snyder,JavaScript,10,CompTIA Security+
+E01589,Joseph Cooper,Java,10,Oracle Java SE 8
+E01590,Joshua Sanchez,Java,3,CompTIA Security+
+E01596,Gregory Harris,Java,7,CompTIA Security+
+E01597,Teresa Barton,JavaScript,6,CompTIA Security+
+E01599,Julie Patrick,JavaScript,5,Oracle Java SE 8
+E01601,Morgan Ferguson,Go,5,Oracle Java SE 8
+E01605,Wendy King,Go,5,Oracle Java SE 8
+E01607,Steven Walker,Go,3,CompTIA Security+
+E01609,Kristen Barron,Java,6,Oracle Java SE 8
+E01610,Eddie Espinoza,C++,10,Oracle Java SE 8
+E01611,Christopher Castro,Python,8,Oracle Java SE 8
+E01612,Antonio Dominguez,Python,6,Oracle Java SE 8
+E01616,Brenda Smith,C++,7,Oracle Java SE 8
+E01617,Anthony Morris II,Python,8,CompTIA Security+
+E01619,Gregory Miller,Python,7,Oracle Java SE 8
+E01621,Mario Pierce,JavaScript,2,Oracle Java SE 8
+E01622,Nicholas Shelton,Java,3,CompTIA Security+
+E01623,April Barnes,JavaScript,4,CompTIA Security+
+E01625,Bryan Barton,Java,10,CompTIA Security+
+E01626,Carolyn Cole,C++,4,Oracle Java SE 8
+E01627,Tiffany Johnson,JavaScript,5,CompTIA Security+
+E01629,Karen Tucker,C++,5,CompTIA Security+
+E01633,Christopher Zimmerman,Python,2,Oracle Java SE 8
+E01634,Thomas Mitchell,Java,6,CompTIA Security+
+E01636,Amber Wilson,Python,7,CompTIA Security+
+E01638,Rhonda Davis,Go,2,Oracle Java SE 8
+E01639,Janet Duran,Python,9,Oracle Java SE 8
+E01643,Jeffery Nash,Go,3,CompTIA Security+
+E01644,Connor Zavala,C++,3,CompTIA Security+
+E01646,Judith Middleton,C++,5,CompTIA Security+
+E01647,Brian Mcintosh,JavaScript,2,Oracle Java SE 8
+E01648,Cindy Fritz,JavaScript,5,CompTIA Security+
+E01649,Kelly Ford,Python,5,CompTIA Security+
+E01651,Michael Castillo,C++,3,CompTIA Security+
+E01652,Gene Huang,Go,10,CompTIA Security+
+E01654,Tina Melton,Go,3,Oracle Java SE 8
+E01655,Kelly Davidson,C++,4,CompTIA Security+
+E01657,John Mullins,Java,7,Oracle Java SE 8
+E01658,Alfred Chan,Go,9,CompTIA Security+
+E01659,Jose Ramirez,C++,10,CompTIA Security+
+E01660,Allison Hardy,Python,10,Oracle Java SE 8
+E01663,Ryan Wright,Python,5,CompTIA Security+
+E01664,Molly Waters,Java,8,Oracle Java SE 8
+E01666,James Mayer,Python,7,Oracle Java SE 8
+E01667,Brian Wagner,Python,7,CompTIA Security+
+E01670,Alexis Moore,JavaScript,4,CompTIA Security+
+E01671,Sonya Mclean,C++,8,Oracle Java SE 8
+E01673,Kristin Douglas,C++,10,CompTIA Security+
+E01676,Brandon Robinson,Python,8,Oracle Java SE 8
+E01677,Brendan Henderson,Go,9,Oracle Java SE 8
+E01680,Debra Berry,Java,7,Oracle Java SE 8
+E01684,Julia Clark,Go,2,CompTIA Security+
+E01685,Dennis Lee,Go,5,Oracle Java SE 8
+E01691,Christina Gray,Go,2,Oracle Java SE 8
+E01692,Kenneth Lewis,Python,9,Oracle Java SE 8
+E01693,Mark Moreno,Go,4,Oracle Java SE 8
+E01694,Julie Wallace,JavaScript,9,Oracle Java SE 8
+E01695,Benjamin Watson,JavaScript,2,CompTIA Security+
+E01696,Zachary Schwartz,Python,7,Oracle Java SE 8
+E01700,Lauren West,Go,3,Oracle Java SE 8
+E01701,Eric Cox,C++,3,CompTIA Security+
+E01704,Andrew Glover,C++,10,Oracle Java SE 8
+E01707,Sherry Smith,Python,7,Oracle Java SE 8
+E01712,Kelly Morrison,JavaScript,7,CompTIA Security+
+E01713,Christopher Adams Jr.,C++,3,Oracle Java SE 8
+E01716,Jenna Hampton,Python,9,Oracle Java SE 8
+E01719,Matthew Cordova,Go,7,CompTIA Security+
+E01721,Tanya Cabrera,Java,4,CompTIA Security+
+E01723,Russell Bass,Go,3,Oracle Java SE 8
+E01724,Marie Scott,Go,7,CompTIA Security+
+E01725,Amanda Smith,JavaScript,9,Oracle Java SE 8
+E01728,Todd Moore,Python,8,CompTIA Security+
+E01731,Brittany Jones,C++,5,CompTIA Security+
+E01733,Justin Romero,Java,9,Oracle Java SE 8
+E01736,Jason Ryan,C++,7,Oracle Java SE 8
+E01737,Samuel Lawrence,C++,8,Oracle Java SE 8
+E01741,Sarah Wade,C++,9,CompTIA Security+
+E01746,Katherine Mueller,Python,9,Oracle Java SE 8
+E01751,Misty Lee,Java,5,Oracle Java SE 8
+E01753,Dr. Garrett Davis,C++,3,CompTIA Security+
+E01754,Jay Montgomery,Java,7,Oracle Java SE 8
+E01755,Garrett Bell,JavaScript,9,CompTIA Security+
+E01757,Sarah Hernandez,Python,9,Oracle Java SE 8
+E01758,Dustin Peterson,Python,4,CompTIA Security+
+E01759,Katrina Anderson,JavaScript,9,CompTIA Security+
+E01760,Christopher Turner,Java,4,CompTIA Security+
+E01761,Crystal Kerr,Python,4,Oracle Java SE 8
+E01763,Debra Lee,C++,5,CompTIA Security+
+E01766,Leroy Molina,C++,6,Oracle Java SE 8
+E01767,Vicki Crane,Java,9,Oracle Java SE 8
+E01768,Mrs. Cynthia White,JavaScript,5,CompTIA Security+
+E01769,Kevin Gordon,JavaScript,2,CompTIA Security+
+E01772,Monica Miller MD,Python,10,Oracle Java SE 8
+E01773,Manuel Moore,Python,7,Oracle Java SE 8
+E01776,Theresa Cole,Python,9,CompTIA Security+
+E01779,Kevin Robinson,Python,10,Oracle Java SE 8
+E01780,Joshua Ford,JavaScript,9,Oracle Java SE 8
+E01786,Vanessa Smith,C++,9,CompTIA Security+
+E01788,Jessica Murphy,Go,2,Oracle Java SE 8
+E01789,Reginald Gonzalez,Go,2,Oracle Java SE 8
+E01790,David Mata,Java,6,Oracle Java SE 8
+E01791,Danielle Coleman,Java,8,CompTIA Security+
+E01792,Whitney Jones,Java,6,Oracle Java SE 8
+E01794,Margaret Rogers,Java,3,CompTIA Security+
+E01795,Crystal Briggs,JavaScript,8,CompTIA Security+
+E01797,Bryan Hill,JavaScript,2,Oracle Java SE 8
+E01799,Dr. Paul Montes,Python,8,CompTIA Security+
+E01800,Kenneth Woods,Go,4,Oracle Java SE 8
+E01802,John Duncan,C++,8,Oracle Java SE 8
+E01804,Shawn Nelson,JavaScript,9,CompTIA Security+
+E01807,Andrea Watts,Java,4,CompTIA Security+
+E01809,Cheryl Collins,Java,7,CompTIA Security+
+E01812,Jennifer Sloan,JavaScript,8,CompTIA Security+
+E01813,Justin Bradley,JavaScript,9,Oracle Java SE 8
+E01818,Christina Jones,C++,8,Oracle Java SE 8
+E01819,Larry Cunningham,C++,5,CompTIA Security+
+E01821,Candace Villarreal,Python,5,Oracle Java SE 8
+E01822,Cynthia Williams DDS,C++,9,CompTIA Security+
+E01825,Christopher Garcia,C++,10,CompTIA Security+
+E01827,Kathy Valdez,Java,4,Oracle Java SE 8
+E01830,Nancy Taylor,Java,3,Oracle Java SE 8
+E01832,Kristen French,Python,9,Oracle Java SE 8
+E01838,Erika Alvarado MD,Python,4,CompTIA Security+
+E01840,Austin Warner,Java,2,CompTIA Security+
+E01841,Victor Shaw MD,JavaScript,9,CompTIA Security+
+E01845,Christopher Barton,C++,5,Oracle Java SE 8
+E01847,Jacob Smith,Java,8,CompTIA Security+
+E01848,Martin Huerta,JavaScript,6,CompTIA Security+
+E01849,Joseph David,JavaScript,5,Oracle Java SE 8
+E01850,Tracy Henderson,Java,6,Oracle Java SE 8
+E01857,Emily Vega,Go,3,Oracle Java SE 8
+E01858,Michael Leonard,JavaScript,2,CompTIA Security+
+E01859,Sandra Foster,Go,10,CompTIA Security+
+E01860,Michael Palmer,JavaScript,5,CompTIA Security+
+E01861,Danny Velasquez,C++,8,Oracle Java SE 8
+E01862,Sydney Sanchez MD,Java,3,Oracle Java SE 8
+E01865,Edward Hughes,Python,4,CompTIA Security+
+E01866,Valerie Riddle,Java,8,Oracle Java SE 8
+E01869,Johnathan Patterson,Java,3,CompTIA Security+
+E01871,Brandon Taylor,Java,6,Oracle Java SE 8
+E01873,Laura Smith,Python,9,CompTIA Security+
+E01875,Lindsey Cain,Python,4,CompTIA Security+
+E01876,Zachary Kim,Go,2,Oracle Java SE 8
+E01879,James Miller,JavaScript,6,Oracle Java SE 8
+E01880,Christina Larson,Python,5,Oracle Java SE 8
+E01881,Jacob Oconnor,JavaScript,5,CompTIA Security+
+E01882,Jeffrey Reid,Python,6,Oracle Java SE 8
+E01883,Cindy Simmons,C++,9,CompTIA Security+
+E01884,Audrey Phillips,Java,7,CompTIA Security+
+E01887,Phillip Russell MD,C++,5,CompTIA Security+
+E01888,Mr. Troy Myers,Go,9,CompTIA Security+
+E01889,Mary Jones,JavaScript,5,Oracle Java SE 8
+E01890,Derek Huerta,Java,2,CompTIA Security+
+E01893,Jason Massey,Python,3,CompTIA Security+
+E01896,Diana Rogers,Java,5,Oracle Java SE 8
+E01897,Margaret Sloan,JavaScript,4,Oracle Java SE 8
+E01898,Lisa Koch,Go,10,CompTIA Security+
+E01900,Kaitlyn Olson,Java,4,CompTIA Security+
+E01901,Lonnie Ho,Python,4,Oracle Java SE 8
+E01902,Kristen Salas,Java,8,CompTIA Security+
+E01903,Ryan Morgan,Java,2,CompTIA Security+
+E01906,Rebecca Gallagher,Java,10,Oracle Java SE 8
+E01909,Michelle Bauer,JavaScript,5,Oracle Java SE 8
+E01910,Alan Gardner,JavaScript,7,Oracle Java SE 8
+E01911,Jeffrey Rodgers,Python,5,CompTIA Security+
+E01913,Vanessa Jones,Java,2,Oracle Java SE 8
+E01914,Ernest Miller,JavaScript,9,Oracle Java SE 8
+E01917,Rachel Mays,C++,4,CompTIA Security+
+E01924,Kenneth Norris,JavaScript,2,Oracle Java SE 8
+E01926,Heather Fisher,JavaScript,4,CompTIA Security+
+E01927,Mary Johnson,C++,7,CompTIA Security+
+E01929,Daniel Harrison,Go,6,Oracle Java SE 8
+E01930,Sandra Bell PhD,Go,4,CompTIA Security+
+E01931,Ashley Jimenez,Go,3,CompTIA Security+
+E01933,Justin Barton,Java,6,CompTIA Security+
+E01934,Ernest Smith,Go,8,CompTIA Security+
+E01935,Amanda Marshall,Go,6,Oracle Java SE 8
+E01936,Brian Kramer,JavaScript,3,CompTIA Security+
+E01939,Colleen Rivera,Java,8,CompTIA Security+
+E01940,Kevin Ballard,JavaScript,9,CompTIA Security+
+E01941,Dr. Cody Morris,Java,9,Oracle Java SE 8
+E01942,Lisa Jensen,Go,7,CompTIA Security+
+E01944,Steven Murphy,C++,4,Oracle Java SE 8
+E01945,Nathan Hicks,JavaScript,8,CompTIA Security+
+E01946,Sandra Davis,Python,10,Oracle Java SE 8
+E01947,Darryl Hall,Python,10,CompTIA Security+
+E01948,Kristy Rich,Java,9,CompTIA Security+
+E01949,Patricia Allen,Java,2,CompTIA Security+
+E01950,Julie Stephens,Go,2,Oracle Java SE 8
+E01953,Stephanie Williamson,Python,4,CompTIA Security+
+E01954,Donald Davis,Go,10,Oracle Java SE 8
+E01956,Joshua Wilson,Java,2,Oracle Java SE 8
+E01961,Brenda Webb,JavaScript,6,Oracle Java SE 8
+E01963,Jacob Suarez,C++,4,Oracle Java SE 8
+E01965,Micheal Orr,JavaScript,9,CompTIA Security+
+E01967,Amy Mendez,C++,6,CompTIA Security+
+E01968,Patrick Brown II,Java,5,Oracle Java SE 8
+E01970,Stacy Bailey,JavaScript,10,CompTIA Security+
+E01971,Justin Cook,Java,10,Oracle Java SE 8
+E01973,Douglas Moreno,JavaScript,4,CompTIA Security+
+E01975,Michael Daugherty,C++,7,CompTIA Security+
+E01978,Brian Hunter,JavaScript,7,CompTIA Security+
+E01980,Michael Miranda,Python,9,CompTIA Security+
+E01989,Anthony Williams,Python,4,Oracle Java SE 8
+E01991,Ms. Angela Campos DVM,Java,7,CompTIA Security+
+E01992,Shelby Elliott,C++,9,Oracle Java SE 8
+E01995,Aimee Young,Python,6,CompTIA Security+
+E02000,Brian Ward,Java,2,Oracle Java SE 8
+E02001,Maria Garza,C++,5,CompTIA Security+
+E02004,Katherine Morrison,C++,8,CompTIA Security+
+E02005,Robert Chambers,C++,6,CompTIA Security+
+E02006,Mary Henderson,Go,3,CompTIA Security+
+E02007,Erik Garcia,Java,4,CompTIA Security+
+E02010,Ronald Figueroa,C++,8,CompTIA Security+
+E02013,Jose Hull,C++,3,CompTIA Security+
+E02015,Edward Jones,Go,4,CompTIA Security+
+E02016,Courtney Flores,C++,5,CompTIA Security+
+E02018,Jonathan Lewis,JavaScript,3,CompTIA Security+
+E02019,Mary Hernandez,Go,2,CompTIA Security+
+E02022,Michelle Williams,Python,6,CompTIA Security+
+E02023,April May,Java,8,Oracle Java SE 8
+E02025,Angel Bautista,JavaScript,8,Oracle Java SE 8
+E02026,Michelle Roberts,C++,9,CompTIA Security+
+E02029,Richard Wells,C++,7,Oracle Java SE 8
+E02030,Christopher Richardson,Go,4,CompTIA Security+
+E02032,Mr. Curtis Gonzalez,C++,10,Oracle Java SE 8
+E02034,Austin Martinez,Java,8,CompTIA Security+
+E02035,Robert Snow,JavaScript,6,CompTIA Security+
+E02036,Nicole Young,JavaScript,8,CompTIA Security+
+E02037,William Hurst,Java,9,Oracle Java SE 8
+E02039,Leslie Collins,JavaScript,2,Oracle Java SE 8
+E02041,Jennifer Adams,Go,10,CompTIA Security+
+E02046,Tina Thomas,Python,10,Oracle Java SE 8
+E02047,Daniel Barnes,JavaScript,10,Oracle Java SE 8
+E02048,David Wilson,C++,10,CompTIA Security+
+E02051,James Christensen DDS,C++,2,Oracle Java SE 8
+E02052,Daniel Harrington,Java,5,CompTIA Security+
+E02054,Gloria Harvey,Python,10,Oracle Java SE 8
+E02055,Pamela Whitehead,Python,9,Oracle Java SE 8

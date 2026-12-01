@@ -1,106 +1,187 @@
-"""
-analysis.py - MEMBER B owns this file.
-
-Student(s): <names>
-Project: Project 2, Part A steps 4-5: analysis tasks and visualization
-Description: <write 1-2 lines about what this module does>
-AI-generated code: <X>%. We confirm that we understand all the code.
-"""
 import os
-
-import matplotlib
-matplotlib.use("Agg")  # save figures to files without opening a window
-import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
-import seaborn as sns
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
 
-from config import LIST_SEP, OUTPUT_CSV, PLOTS_DIR, RESULTS_DIR
+CSV_FILE = "output.csv"
+RESULTS_DIR = "results"
+PLOTS_DIR = "plots"
+COL_ID = "employee_id"
+COL_NAME = "employee_name"
+COL_SKILL = "primary_skill"
+COL_EXP = "years_experience"
+COL_CURRENT = "current_certs"
+COL_EXPIRED = "expired_certs"
 
-
-def load_table(path=OUTPUT_CSV):
-    """
-    TODO: read output.csv (written by Member A) into a DataFrame and return it.
-    Hint: pd.read_csv(path, keep_default_na=False) keeps empty cells as "" instead of NaN.
-    """
-    raise NotImplementedError("TODO (Member B): implement load_table")
-
-
-def _explode_list_column(df, column):
-    """
-    TODO: a cell like "a;b;c" -> three separate rows. Return a Series without empty values.
-    Hint: df[column].str.split(LIST_SEP).explode().str.strip()  then drop the "" values.
-    """
-    raise NotImplementedError("TODO (Member B): implement _explode_list_column")
-
-
-# ---------- Analysis task 1 (required) ----------
-def count_certifications(df):
-    """
-    TODO: count certifications BY TYPE. Return a DataFrame with columns
-    current / expired / total (index = certification name), sorted by total, descending.
-    Hint: _explode_list_column + value_counts() for current_certs and expired_certs,
-    then pd.concat([...], axis=1).fillna(0).astype(int)
-    """
-    raise NotImplementedError("TODO (Member B): implement count_certifications")
+def explode_list_column(df, col):
+    out = df.copy()
+    out[col] = out[col].fillna("").astype(str)
+    out[col] = out[col].str.split(";")
+    out = out.explode(col)
+    out[col] = out[col].str.strip()
+    return out[out[col] != ""]
 
 
-# ---------- Analysis task 2 (required) ----------
-def employees_with_expired_certs(df):
-    """
-    TODO: return the employees that have at least ONE expired certification
-    (columns: employee_id, employee_name, primary_skill, expired_certs).
-    Hint: expired_certs is "" when there is none -> boolean mask on != "".
-    """
-    raise NotImplementedError("TODO (Member B): implement employees_with_expired_certs")
+def count_items(series):
+    return (series.fillna("").astype(str)
+            .apply(lambda s: len([x for x in s.split(";") if x.strip()])))
 
 
-# ---------- Extra (bonus) ----------
+
+def certifications_by_type(df):
+    current = explode_list_column(df, COL_CURRENT)[COL_CURRENT]
+    expired = explode_list_column(df, COL_EXPIRED)[COL_EXPIRED]
+    table = pd.DataFrame({
+        "current": current.value_counts(),
+        "expired": expired.value_counts(),
+    }).fillna(0).astype(int)
+    table["total"] = table["current"] + table["expired"]
+    table = table.sort_values("total", ascending=False)
+    table.index.name = "certification"
+    return table
+
+
+def employees_with_expired(df):
+    has_expired = df[COL_EXPIRED].fillna("").astype(str).str.strip() != ""
+    return df[has_expired][[COL_ID, COL_NAME, COL_SKILL, COL_EXP, COL_EXPIRED]]
+
+
+def skill_distribution(df):
+    counts = df[COL_SKILL].value_counts()
+    counts.index.name = "primary_skill"
+    return counts.rename("employees")
+
+
 def avg_experience_per_skill(df):
-    """
-    TODO: average years_experience for each primary_skill (also show the count).
-    Hint: df.groupby("primary_skill")["years_experience"].agg(["count", "mean"])
-    """
-    raise NotImplementedError("TODO (Member B): implement avg_experience_per_skill")
+    avg = df.groupby(COL_SKILL)[COL_EXP].agg(["count", "mean"]).round(2)
+    return avg.sort_values("mean", ascending=False)
 
 
-def count_by_primary_skill(df):
-    """TODO: number of employees per primary skill (value_counts)."""
-    raise NotImplementedError("TODO (Member B): implement count_by_primary_skill")
+def pct_expired_by_experience(df):
+    has_expired = df[COL_EXPIRED].fillna("").astype(str).str.strip() != ""
+    tmp = pd.DataFrame({COL_EXP: df[COL_EXP], "has_expired": has_expired})
+    grouped = tmp.groupby(COL_EXP)["has_expired"].agg(["count", "mean"])
+    grouped["pct_expired"] = grouped["mean"] * 100
+    return grouped
 
 
-# ---------- Visualization (bonus +0.5) ----------
+
 def plot_certifications(cert_table):
-    """
-    TODO: stacked bar chart of current vs expired per certification.
-    Save to os.path.join(PLOTS_DIR, "certifications_by_type.png"). Title + axis labels!
-    """
-    raise NotImplementedError("TODO (Member B): implement plot_certifications")
+    fig, ax = plt.subplots(figsize=(10, 6))
+    cert_table[["current", "expired"]].plot(
+        kind="bar",
+        stacked=True,
+        ax=ax
+        ,color=['#D4A437']
+    )
+    ax.set_title("Certifications by type (current vs expired)")
+    ax.set_xlabel("Certification")
+    ax.set_ylabel("Number of employees")
+    ax.tick_params(axis="x", rotation=30)
+
+    plt.setp(ax.get_xticklabels(), ha="right")
+    fig.tight_layout()
+    fig.canvas.draw()
+    image = np.asarray(fig.canvas.buffer_rgba())
+
+    plt.imsave(
+    os.path.join(PLOTS_DIR, "certifications_by_type.png"),
+    image
+    )
+    plt.close(fig)
+
 
 
 def plot_skill_distribution(skill_counts):
-    """TODO: bar chart of employees per primary skill -> plots/skill_distribution.png"""
-    raise NotImplementedError("TODO (Member B): implement plot_skill_distribution")
+    fig, ax = plt.subplots(figsize=(8, 6))
+    ax.bar(skill_counts.index.astype(str), skill_counts.values,color=["#C45A24"])
+    ax.set_title("Employees per primary skill")
+    ax.set_xlabel("Primary skill")
+    ax.set_ylabel("Number of employees")
+    plt.xticks(rotation=30, ha="right")
+    plt.tight_layout()
+    fig.canvas.draw()
+    image = np.asarray(fig.canvas.buffer_rgba())
+
+    plt.imsave(
+    os.path.join(PLOTS_DIR, "skill_distribution.png"),
+    image
+     )
+    plt.close(fig)
+
 
 
 def plot_experience_vs_expired(df):
-    """
-    TODO: % of employees with an expired certification, for each value of years_experience
-    -> plots/experience_vs_expired.png.
-    Note: every employee has exactly 2 current certs, so 'experience vs current certs'
-    would be a flat line. Check this yourself and explain it in the report!
-    """
-    raise NotImplementedError("TODO (Member B): implement plot_experience_vs_expired")
+    grouped = pct_expired_by_experience(df)
+    fig, ax = plt.subplots(figsize=(10, 6))
+    bars = ax.bar(grouped.index.astype(str), grouped["pct_expired"],color = ["#808000", "#800000"])
+    for bar, n in zip(bars, grouped["count"]):
+        ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height(),
+                f"n={n}", ha="center", va="bottom", fontsize=8 )
+    ax.set_title("% of employees with an expired certification vs years of experience")
+    ax.set_xlabel("Years of experience")
+    ax.set_ylabel("% with an expired certification")
+    plt.tight_layout()
+    fig.canvas.draw()
+    image = np.asarray(fig.canvas.buffer_rgba())
+
+    plt.imsave(
+        os.path.join(PLOTS_DIR, "experience_vs_expired.png"),
+        image
+    )
+    plt.close(fig)
+
 
 
 def run_analysis(df=None):
-    """
-    TODO: glue function. Create RESULTS_DIR and PLOTS_DIR (os.makedirs, exist_ok=True),
-    load the table if df is None, run every analysis, print the results,
-    save each result to results/*.csv, and create the plots.
-    """
-    raise NotImplementedError("TODO (Member B): implement run_analysis")
+    os.makedirs(RESULTS_DIR, exist_ok=True)
+    os.makedirs(PLOTS_DIR, exist_ok=True)
+
+    if df is None:
+        df = pd.read_csv(CSV_FILE)
+    print(f"Loaded {len(df)} rows, {len(df.columns)} columns")
+
+    n_before = len(df)
+    df = df.drop_duplicates(subset=COL_ID).reset_index(drop=True)
+    print(f"Unique employees: {len(df)} (dropped {n_before - len(df)} repeated)")
+
+    cert_counts = certifications_by_type(df)
+    cert_counts.to_csv(os.path.join(RESULTS_DIR, "certifications_by_type.csv"))
+    print("\nCertifications by type:")
+    print(cert_counts)
+
+
+    expired_emps = employees_with_expired(df)
+    expired_emps.to_csv(os.path.join(RESULTS_DIR, "employees_expired_certs.csv"), index=False)
+    n_exp = len(expired_emps)
+    print(f"\nEmployees with expired certs: {n_exp} of {len(df)} ({100 * n_exp / len(df):.1f}%)")
+
+    skills = skill_distribution(df)
+    skills.to_csv(os.path.join(RESULTS_DIR, "skill_distribution.csv"))
+    print("\nEmployees per primary skill:")
+    print(skills)
+
+    avg_exp = avg_experience_per_skill(df)
+    avg_exp.to_csv(os.path.join(RESULTS_DIR, "avg_experience_per_skill.csv"))
+    print("\nAverage experience per primary skill:")
+    print(avg_exp)
+
+    n_current = count_items(df[COL_CURRENT])
+    print("\nCurrent certs per employee (value counts):")
+    print(n_current.value_counts())
+    if n_current.nunique() == 1:
+        print("--> Every employee has the same number of current certs so a plot of "
+              "experience vs current certs would be a flat line (no variation to show).")
+
+
+    plot_certifications(cert_counts)
+    plot_skill_distribution(skills)
+    plot_experience_vs_expired(df)
+
+    print("\nDone")
 
 
 if __name__ == "__main__":
-    # Quick self-test: python analysis.py   (needs output.csv from Member A)
     run_analysis()
