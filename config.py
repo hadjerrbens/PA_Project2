@@ -1,11 +1,6 @@
 """
-config.py - SHARED SETTINGS. NOBODY EDITS THIS FILE ALONE.
-If you need a change, tell the team first (it affects everyone).
-
-Student(s): <names>
-Project: Project 2 - Data Types Manipulation
+config.py - SHARED SETTINGS.
 Description: Paths and the agreed column names used by all modules.
-AI-generated code: <X>%. We confirm that we understand all the code.
 """
 import os
 
@@ -13,15 +8,15 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Inputs
 DATA_FILE = os.path.join(BASE_DIR, "data", "employees-10-level_5MB.json")
-VIDEO_FILE = os.path.join(BASE_DIR, "data", "sample_video.mp4")  # replace with your own video
+VIDEO_FILE = os.path.join(BASE_DIR, "data", "Every Physics Law Explained in 11 Minutes.mp4") 
 
 # Outputs (required deliverables live in the project root)
 OUTPUT_CSV = os.path.join(BASE_DIR, "output.csv")
 VIDEO_JSON = os.path.join(BASE_DIR, "video_metadata.json")
 
 # Extra outputs
-RESULTS_DIR = os.path.join(BASE_DIR, "results")   # analysis CSVs (Member B)
-PLOTS_DIR = os.path.join(BASE_DIR, "plots")       # figures (Member B)
+RESULTS_DIR = os.path.join(BASE_DIR, "results")   # analysis CSVs
+PLOTS_DIR = os.path.join(BASE_DIR, "plots")       # figures 
 
 # The agreed contract between A (writes) and B (reads)
 COLUMNS = [
