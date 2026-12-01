@@ -74,7 +74,7 @@ def plot_certifications(cert_table):
         kind="bar",
         stacked=True,
         ax=ax
-        ,color=['#D4A437']
+        ,color=["#808000", "#800000"]
     )
     ax.set_title("Certifications by type (current vs expired)")
     ax.set_xlabel("Certification")
@@ -116,7 +116,7 @@ def plot_skill_distribution(skill_counts):
 def plot_experience_vs_expired(df):
     grouped = pct_expired_by_experience(df)
     fig, ax = plt.subplots(figsize=(10, 6))
-    bars = ax.bar(grouped.index.astype(str), grouped["pct_expired"],color = ["#808000", "#800000"])
+    bars = ax.bar(grouped.index.astype(str), grouped["pct_expired"],color = ['#D4A437'])
     for bar, n in zip(bars, grouped["count"]):
         ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height(),
                 f"n={n}", ha="center", va="bottom", fontsize=8 )
